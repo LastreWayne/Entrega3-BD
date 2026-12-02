@@ -1,7 +1,7 @@
 // Wheels Alpes - Entrega 3: creacion de colecciones e indices
 // Ejecutar con: mongosh "<MONGO_URI>" --file 01_crear_colecciones.js
 // IMPORTANTE: el servidor del curso solo permite escribir en la BD asignada al grupo.
-const DB_NAME = "ISIS2304F13202620"; // <-- cambiar si el grupo usa otra BD
+const DB_NAME = "wheels_alpes"; // <-- cambiar si el grupo usa otra BD
 use(DB_NAME);
 
 db.createCollection("usuarios_ref");

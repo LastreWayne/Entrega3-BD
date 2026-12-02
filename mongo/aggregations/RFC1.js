@@ -1,4 +1,4 @@
-const DB_NAME = "ISIS2304F13202620"; // <-- misma BD que en 01 y 02
+const DB_NAME = "wheels_alpes"; // <-- misma BD que en 01 y 02
 use(DB_NAME);
 
 // Parametros (en la API llegan como query params)

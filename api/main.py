@@ -30,8 +30,8 @@ app.add_middleware(
 # ==========================================
 # Configuración de Base de Datos
 # ==========================================
-client = MongoClient(os.environ["MONGO_URI"], serverSelectionTimeoutMS=5000)
-db = client[os.environ.get("MONGO_DB", "ISIS2304F13202620")]
+client = MongoClient(os.environ["MONGO_URI"], serverSelectionTimeoutMS=5000, tz_aware=True)
+db = client[os.environ.get("MONGO_DB", "wheels_alpes")]
 
 ESTADOS_PUBLICOS = ["publicada", "destacada"]
 TZ = "America/Bogota"                       # meses/años se agrupan en hora de Colombia
@@ -81,6 +81,11 @@ def buscar_resena(id_viaje, pasajero_documento):
 
 def insertar(coleccion, documento, msg_duplicado):
     """Inserta traduciendo los errores de Mongo a respuestas HTTP legibles en APEX."""
+    # Verificación explícita (RF1/RF6); el índice único de 01_crear_colecciones.js lo
+    # garantiza además a nivel de BD, incluso ante dos peticiones simultáneas.
+    llave = {"id_viaje": documento["id_viaje"], "pasajero_documento": documento["pasajero_documento"]}
+    if db[coleccion].find_one(llave) is not None:
+        raise HTTPException(status_code=409, detail=msg_duplicado)
     try:
         db[coleccion].insert_one(documento)
     except DuplicateKeyError:

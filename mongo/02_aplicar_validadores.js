@@ -2,7 +2,7 @@
 // Ejecutar DESPUES de 01_crear_colecciones.js:
 //   mongosh "<MONGO_URI>" --file 02_aplicar_validadores.js
 // Fuente de verdad: validators/*.json (este script se genera a partir de ellos).
-const DB_NAME = "ISIS2304F13202620"; // <-- misma BD que en 01_crear_colecciones.js
+const DB_NAME = "wheels_alpes"; // <-- misma BD que en 01_crear_colecciones.js
 use(DB_NAME);
 
 db.runCommand({
