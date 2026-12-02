@@ -1,0 +1,35 @@
+<div class="wa-seccion">Escribir una reseña (RF1)</div>
+<div class="wa-form">
+  <label class="wa-ancho">Viaje completado
+    <select id="wa-viaje"><option>Cargando…</option></select>
+  </label>
+  <label>Calificación
+    <select id="wa-estrellas">
+      <option value="5">5 - Excelente</option><option value="4">4 - Bueno</option>
+      <option value="3">3 - Regular</option><option value="2">2 - Malo</option><option value="1">1 - Muy malo</option>
+    </select>
+  </label>
+  <label class="wa-ancho">Comentario
+    <textarea id="wa-comentario" maxlength="500" placeholder="¿Cómo fue el viaje?"></textarea>
+  </label>
+  <button type="button" id="wa-publicar" class="t-Button t-Button--hot">Publicar reseña</button>
+</div>
+
+<div id="wa-editar" class="wa-panel" style="display: none">
+  <div class="wa-seccion" style="margin-top: 0">Editar reseña (RF2) <span id="wa-editar-titulo"></span></div>
+  <div class="wa-form">
+    <label>Calificación
+      <select id="wa-editar-estrellas">
+        <option value="5">5</option><option value="4">4</option><option value="3">3</option><option value="2">2</option><option value="1">1</option>
+      </select>
+    </label>
+    <label class="wa-ancho">Comentario
+      <textarea id="wa-editar-comentario" maxlength="500"></textarea>
+    </label>
+    <button type="button" id="wa-guardar" class="t-Button t-Button--hot">Guardar cambios</button>
+    <button type="button" id="wa-cancelar" class="t-Button">Cancelar</button>
+  </div>
+</div>
+
+<div class="wa-seccion">Mis reseñas (RF5)</div>
+<div id="wa-mias"></div>

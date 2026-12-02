@@ -1,0 +1,22 @@
+<div class="wa-seccion">Calificar a un pasajero (RF6)</div>
+<div class="wa-form">
+  <label class="wa-ancho">Pasajero y viaje completado
+    <select id="wa-par"><option>Cargando…</option></select>
+  </label>
+  <label>Calificación
+    <select id="wa-estrellas">
+      <option value="5">5 - Excelente</option><option value="4">4 - Bueno</option>
+      <option value="3">3 - Regular</option><option value="2">2 - Malo</option><option value="1">1 - Muy malo</option>
+    </select>
+  </label>
+  <label class="wa-ancho">Comentario (opcional)
+    <textarea id="wa-comentario" maxlength="500"></textarea>
+  </label>
+  <button type="button" id="wa-calificar" class="t-Button t-Button--hot">Calificar</button>
+</div>
+
+<div class="wa-seccion">Perfil del pasajero seleccionado</div>
+<div id="wa-perfil"></div>
+
+<div class="wa-seccion">Calificaciones que he dado</div>
+<div id="wa-dadas"></div>

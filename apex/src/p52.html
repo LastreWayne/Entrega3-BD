@@ -1,0 +1,32 @@
+<div class="wa-form">
+  <label>Ordenar por
+    <select id="wa-orden">
+      <option value="fecha">Fecha (recientes primero)</option>
+      <option value="calificacion">Calificación (mayor primero)</option>
+      <option value="calificacion_asc">Calificación (menor primero)</option>
+    </select>
+  </label>
+  <label>Mostrar
+    <select id="wa-filtro">
+      <option value="todas">Todas</option>
+      <option value="sin">Sin responder</option>
+      <option value="con">Respondidas</option>
+      <option value="eliminada">Eliminadas</option>
+    </select>
+  </label>
+</div>
+<div id="wa-resumen" class="wa-resumen"></div>
+
+<div id="wa-responder" class="wa-panel" style="display: none">
+  <div class="wa-seccion" style="margin-top: 0">Responder reseña (RF7) <span id="wa-responder-titulo"></span></div>
+  <div id="wa-responder-original" class="wa-sub" style="margin-bottom: .5rem"></div>
+  <div class="wa-form">
+    <label class="wa-ancho">Respuesta pública
+      <textarea id="wa-respuesta" maxlength="500"></textarea>
+    </label>
+    <button type="button" id="wa-enviar" class="t-Button t-Button--hot">Publicar respuesta</button>
+    <button type="button" id="wa-cancelar" class="t-Button">Cancelar</button>
+  </div>
+</div>
+
+<div id="wa-lista"></div>

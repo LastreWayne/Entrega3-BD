@@ -1,0 +1,21 @@
+<div class="wa-form">
+  <label class="wa-ancho">Conductor
+    <select id="wa-conductor"><option>Cargando…</option></select>
+  </label>
+  <label>Ordenar por
+    <select id="wa-orden">
+      <option value="fecha">Más recientes</option>
+      <option value="utilidad">Más útiles</option>
+    </select>
+  </label>
+  <label>Por página
+    <select id="wa-tam"><option>5</option><option selected>10</option><option>20</option></select>
+  </label>
+</div>
+<div id="wa-resumen" class="wa-resumen"></div>
+<div id="wa-lista"></div>
+<div class="wa-pager">
+  <button type="button" id="wa-ant" class="t-Button t-Button--small">&larr; Anterior</button>
+  <span id="wa-pagina"></span>
+  <button type="button" id="wa-sig" class="t-Button t-Button--small">Siguiente &rarr;</button>
+</div>
