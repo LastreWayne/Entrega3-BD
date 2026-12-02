@@ -1,0 +1,48 @@
+{
+  "$jsonSchema": {
+    "bsonType": "object",
+    "required": [
+      "id_viaje",
+      "conductor_documento",
+      "placa",
+      "fecha_completado",
+      "participantes",
+      "fecha_sincronizacion"
+    ],
+    "properties": {
+      "_id": {
+        "bsonType": "objectId"
+      },
+      "id_viaje": {
+        "bsonType": [
+          "int",
+          "long"
+        ]
+      },
+      "conductor_documento": {
+        "bsonType": [
+          "int",
+          "long"
+        ]
+      },
+      "placa": {
+        "bsonType": "string"
+      },
+      "fecha_completado": {
+        "bsonType": "date"
+      },
+      "participantes": {
+        "bsonType": "array",
+        "items": {
+          "bsonType": [
+            "int",
+            "long"
+          ]
+        }
+      },
+      "fecha_sincronizacion": {
+        "bsonType": "date"
+      }
+    }
+  }
+}

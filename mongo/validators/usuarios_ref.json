@@ -1,0 +1,46 @@
+{
+  "$jsonSchema": {
+    "bsonType": "object",
+    "required": [
+      "documento",
+      "nombre",
+      "apellido",
+      "universidad",
+      "rol",
+      "fecha_sincronizacion"
+    ],
+    "properties": {
+      "_id": {
+        "bsonType": "objectId"
+      },
+      "documento": {
+        "bsonType": [
+          "int",
+          "long"
+        ]
+      },
+      "nombre": {
+        "bsonType": "string"
+      },
+      "apellido": {
+        "bsonType": "string"
+      },
+      "universidad": {
+        "bsonType": "string"
+      },
+      "rol": {
+        "enum": [
+          "CONDUCTOR",
+          "PASAJERO"
+        ],
+        "description": "Rol de la cuenta en Oracle (APP_USUARIO.rol)"
+      },
+      "fecha_sincronizacion": {
+        "bsonType": "date"
+      },
+      "zona_tarifaria_origen": {
+        "bsonType": "string"
+      }
+    }
+  }
+}

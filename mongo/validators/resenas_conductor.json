@@ -1,0 +1,110 @@
+{
+  "$jsonSchema": {
+    "bsonType": "object",
+    "required": [
+      "id_viaje",
+      "pasajero_documento",
+      "conductor_documento",
+      "calificacion",
+      "comentario",
+      "fecha_creacion",
+      "fecha_actualizacion",
+      "estado",
+      "utilidad"
+    ],
+    "properties": {
+      "_id": {
+        "bsonType": "objectId"
+      },
+      "id_viaje": {
+        "bsonType": [
+          "int",
+          "long"
+        ]
+      },
+      "pasajero_documento": {
+        "bsonType": [
+          "int",
+          "long"
+        ]
+      },
+      "conductor_documento": {
+        "bsonType": [
+          "int",
+          "long"
+        ]
+      },
+      "calificacion": {
+        "bsonType": "int",
+        "minimum": 1,
+        "maximum": 5,
+        "description": "Estrellas de 1 a 5"
+      },
+      "comentario": {
+        "bsonType": "string"
+      },
+      "fecha_creacion": {
+        "bsonType": "date"
+      },
+      "fecha_actualizacion": {
+        "bsonType": "date"
+      },
+      "estado": {
+        "enum": [
+          "publicada",
+          "eliminada",
+          "destacada"
+        ],
+        "description": "Estado de la resena"
+      },
+      "utilidad": {
+        "bsonType": [
+          "int",
+          "long"
+        ],
+        "minimum": 0
+      },
+      "respuesta_conductor": {
+        "bsonType": "object",
+        "required": [
+          "texto",
+          "fecha_creacion",
+          "fecha_actualizacion"
+        ],
+        "properties": {
+          "texto": {
+            "bsonType": "string"
+          },
+          "fecha_creacion": {
+            "bsonType": "date"
+          },
+          "fecha_actualizacion": {
+            "bsonType": "date"
+          }
+        }
+      },
+      "eliminacion": {
+        "bsonType": "object",
+        "required": [
+          "por",
+          "fecha"
+        ],
+        "properties": {
+          "por": {
+            "enum": [
+              "pasajero",
+              "conductor"
+            ],
+            "description": "Quien elimino la resena"
+          },
+          "fecha": {
+            "bsonType": "date"
+          },
+          "motivo": {
+            "bsonType": "string"
+          }
+        }
+      }
+    }
+  }
+}
