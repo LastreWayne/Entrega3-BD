@@ -9,7 +9,7 @@
 -- en sesión, así el navegador no decide en nombre de quién se escribe.
 
 create or replace package wa_pkg as
-    c_base constant varchar2(200) := 'https://wheels-alpes-api.onrender.com';
+    c_base constant varchar2(200) := 'https://entrega3-bd.onrender.com';
     function mi_doc return varchar2;
     procedure api;
     procedure datos;
